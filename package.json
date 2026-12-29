@@ -24,6 +24,7 @@
   },
   "files": [
     "dist/src",
+    "CHANGELOG.md",
     "tlt.config.example.json"
   ],
   "engines": {

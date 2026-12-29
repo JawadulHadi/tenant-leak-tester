@@ -154,6 +154,10 @@ A clean run is not proof that your API is safe.
 - A change that does not show when tenant A reads the data back is reported as `UNSURE` or missed.
 - Routes behind GraphQL, gRPC or WebSockets are not covered.
 
+## Release notes
+
+See [what changed in each version](https://github.com/JawadulHadi/tenant-leak-tester/blob/main/CHANGELOG.md).
+
 ## License
 
 MIT
