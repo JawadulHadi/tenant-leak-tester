@@ -5,6 +5,7 @@
     "moduleResolution": "nodenext",
     "rootDir": ".",
     "outDir": "dist",
+    "newLine": "lf",
     "strict": true,
     "types": ["node"],
     "experimentalDecorators": true,

@@ -5,8 +5,11 @@ inputs:
     description: Path to the config file in your repository
     default: tlt.config.json
   writes:
-    description: Also send PATCH, PUT and DELETE (disposable test data only)
+    description: Also send POST, PATCH, PUT and DELETE (disposable test data only)
     default: 'false'
+  sarif:
+    description: Write the findings to this SARIF file
+    default: ''
 runs:
   using: composite
   steps:
@@ -19,8 +22,10 @@ runs:
     - run: |
         args=(--config "$TLT_CONFIG")
         if [ "$TLT_WRITES" = "true" ]; then args+=(--writes); fi
+        if [ -n "$TLT_SARIF" ]; then args+=(--sarif "$TLT_SARIF"); fi
         node "$GITHUB_ACTION_PATH/dist/src/cli.js" "${args[@]}"
       shell: bash
       env:
         TLT_CONFIG: ${{ inputs.config }}
         TLT_WRITES: ${{ inputs.writes }}
+        TLT_SARIF: ${{ inputs.sarif }}

@@ -36,6 +36,7 @@ test('finds the write leaks when writes are enabled', () =>
       'GET /invoices/{id}',
       'GET /reports/search',
       'PATCH /invoices/{id}',
+      'POST /projects/{projectId}/tasks',
     ]);
     assert.ok(routes(results, 'OK').includes('PATCH /projects/{id}'));
   }));
@@ -52,7 +53,7 @@ test('passes a correctly isolated API, including writes and nested routes', () =
 test('refuses to report success when a tenant cannot log in', () =>
   withDemo(false, async (url) => {
     const config = demoConfig(url);
-    config.tenants.b.headers.authorization = 'Bearer expired';
+    config.tenants.b = { headers: { authorization: 'Bearer expired' } };
     await assert.rejects(scan(config), /Tenant b cannot read/);
   }));
 

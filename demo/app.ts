@@ -125,7 +125,7 @@ class InvoicesController {
 @Controller('projects')
 @UseGuards(TenantGuard)
 class ProjectsController {
-  constructor(@Inject(Store) private store: Store) {}
+  constructor(@Inject(Store) private store: Store, @Inject(LEAKY) private leaky: boolean) {}
 
   @Get()
   list(@Req() req: Authed) {
@@ -141,7 +141,8 @@ class ProjectsController {
 
   @Post(':projectId/tasks')
   addTask(@Req() req: Authed, @Param('projectId') projectId: string, @Body() body: { title?: string }) {
-    this.store.own(this.store.data.projects, req.tenant, projectId);
+    // Bug when leaky: anyone can add a task to any project.
+    if (!this.leaky) this.store.own(this.store.data.projects, req.tenant, projectId);
     const row = { ...this.store.create(req.tenant, 'tsk', body?.title), projectId };
     this.store.data.tasks.push(row);
     return row;

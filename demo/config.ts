@@ -7,5 +7,6 @@ export const demoConfig = (url: string): Config => ({
     a: { headers: { authorization: 'Bearer token-a' } },
     b: { headers: { authorization: 'Bearer token-b' } },
   },
-  ignore: ['GET /health'],
+  // Sign-up is public on purpose.
+  ignore: ['GET /health', 'POST /companies'],
 });

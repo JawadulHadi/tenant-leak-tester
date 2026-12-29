@@ -1,13 +1,30 @@
 {
   "name": "tenant-leak-tester",
   "version": "0.1.0",
-  "private": true,
   "description": "Checks whether one tenant of your API can read or change another tenant's data",
+  "keywords": [
+    "api-security",
+    "multi-tenant",
+    "tenant-isolation",
+    "bola",
+    "idor",
+    "openapi",
+    "sarif"
+  ],
+  "license": "MIT",
+  "author": "JawadulHadi",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/JawadulHadi/tenant-leak-tester.git"
+  },
+  "homepage": "https://github.com/JawadulHadi/tenant-leak-tester#readme",
+  "bugs": "https://github.com/JawadulHadi/tenant-leak-tester/issues",
   "bin": {
     "tenant-leak-tester": "dist/src/cli.js"
   },
   "files": [
-    "dist/src"
+    "dist/src",
+    "tlt.config.example.json"
   ],
   "engines": {
     "node": ">=22"
@@ -16,7 +33,8 @@
     "build": "tsc",
     "test": "npm run build && node --test \"dist/test/*.test.js\"",
     "demo": "npm run build && node dist/demo/run.js",
-    "companies": "npm run build && node dist/demo/companies.js"
+    "companies": "npm run build && node dist/demo/companies.js",
+    "prepublishOnly": "npm test"
   },
   "devDependencies": {
     "@nestjs/common": "^12.7.6",
