@@ -2,6 +2,14 @@
 
 The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and versions follow [Semantic Versioning](https://semver.org/).
 
+## [0.1.2] - 2026-12-29
+
+The tool works exactly as in 0.1.1.
+
+### Changed
+
+- Releases are now published by a GitHub Actions workflow using npm trusted publishing, so no npm token is stored and npm records where each package was built.
+
 ## [0.1.1] - 2026-12-29
 
 A documentation release. The tool works exactly as in 0.1.0.
@@ -37,5 +45,6 @@ First release.
 - `--writes` really changes, deletes and adds data. Use a test environment with disposable data.
 - A clean run is not proof that your API is safe. See the [limits](https://jawadulhadi.github.io/tenant-leak-tester/guide.html#limits).
 
+[0.1.2]: https://github.com/JawadulHadi/tenant-leak-tester/compare/v0.1.1...v0.1.2
 [0.1.1]: https://github.com/JawadulHadi/tenant-leak-tester/compare/v0.1.0...v0.1.1
 [0.1.0]: https://github.com/JawadulHadi/tenant-leak-tester/releases/tag/v0.1.0

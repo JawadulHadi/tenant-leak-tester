@@ -390,5 +390,13 @@ npm test
 | `demo/` | The demo API |
 | `test/` | Tests against the demo and small local servers |
 
+### Releasing a new version
+
+1. Add the notes to `CHANGELOG.md` under a heading such as `## [0.2.0] - 2027-01-15`.
+2. Set the same version with `npm version 0.2.0 --no-git-tag-version`, then commit and push.
+3. Push the tag: `git tag v0.2.0` and `git push origin v0.2.0`.
+
+The tag starts `.github/workflows/publish.yml`, which tests, publishes to npm and creates the GitHub release with those notes.
+
 Report problems at https://github.com/JawadulHadi/tenant-leak-tester/issues.
 <!-- {% endraw %} -->
