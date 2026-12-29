@@ -32,6 +32,8 @@ Search the project for: the OpenAPI document (for NestJS `SwaggerModule.setup('a
 }
 ```
 
+Load the real key from an environment variable. Never write it out or ask for it in chat.
+
 `baseUrl` plus each path in the document is the request URL; the document's `servers` section is not used. Add only the keys the API needs:
 
 - `login` instead of `headers`, for short-lived tokens: `{ "path": "/auth/login", "body": { "email": "a@example.test", "password": "${TENANT_A_PASSWORD}" }, "token": "data.accessToken" }`. Without `token`, the login cookies are used. Form-encoded and two-factor logins are not supported.
