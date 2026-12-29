@@ -1,0 +1,31 @@
+{
+  "name": "tenant-leak-tester",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Checks whether one tenant of your API can read or change another tenant's data",
+  "bin": {
+    "tenant-leak-tester": "dist/src/cli.js"
+  },
+  "files": [
+    "dist/src"
+  ],
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "build": "tsc",
+    "test": "npm run build && node --test \"dist/test/*.test.js\"",
+    "demo": "npm run build && node dist/demo/run.js",
+    "companies": "npm run build && node dist/demo/companies.js"
+  },
+  "devDependencies": {
+    "@nestjs/common": "^12.7.6",
+    "@nestjs/core": "^12.7.6",
+    "@nestjs/platform-express": "^12.7.6",
+    "@nestjs/swagger": "^12.2.0",
+    "@types/node": "^26.6.12",
+    "reflect-metadata": "^0.2.2",
+    "rxjs": "^7.8.2",
+    "typescript": "^5.9.3"
+  }
+}
