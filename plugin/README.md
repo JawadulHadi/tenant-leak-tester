@@ -6,13 +6,6 @@ The plugin holds instructions only. It runs no code and sends no requests. You r
 
 Use it only on systems you own or have written permission to test.
 
-## Install
-
-```bash
-claude plugin marketplace add JawadulHadi/tenant-leak-tester
-claude plugin install tenant-leak-tester@tenant-leak-tester
-```
-
 ## Skills
 
 | Skill | Does |
@@ -28,7 +21,7 @@ claude plugin install tenant-leak-tester@tenant-leak-tester
 
 ## Data
 
-The skills have Claude read your project's source and the report you share. The tool itself, which you run with `npx`, sends requests only to the addresses in your config, and `npx` downloads it from the npm registry. See [PRIVACY.md](PRIVACY.md).
+The skills have Claude read your project's source and the report you share. The tool itself, which you install and run yourself, sends requests only to the addresses in your config. See [PRIVACY.md](PRIVACY.md).
 
 ## Support
 
