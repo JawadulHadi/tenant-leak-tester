@@ -1,6 +1,6 @@
 {
   "name": "tenant-leak-tester",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Checks whether one tenant of your API can read or change another tenant's data",
   "keywords": [
     "api-security",
@@ -17,7 +17,7 @@
     "type": "git",
     "url": "git+https://github.com/JawadulHadi/tenant-leak-tester.git"
   },
-  "homepage": "https://github.com/JawadulHadi/tenant-leak-tester#readme",
+  "homepage": "https://jawadulhadi.github.io/tenant-leak-tester/",
   "bugs": "https://github.com/JawadulHadi/tenant-leak-tester/issues",
   "bin": {
     "tenant-leak-tester": "dist/src/cli.js"
