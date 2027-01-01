@@ -11,4 +11,4 @@ What Claude reads while using the plugin's skills is handled under your agreemen
 
 The tenant-leak-tester command line tool is separate software that you run yourself. It sends requests, with the credentials you set, to the addresses in your config.
 
-Questions: <https://github.com/JawadulHadi/tenant-leak-tester/issues>
+Questions: <https://github.com/JawadulHadi/leakcheck/issues>

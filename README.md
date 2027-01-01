@@ -1,4 +1,4 @@
-# tenant-leak-tester
+# leakcheck (tenant-leak-tester)
 
 Checks one thing: can one customer of your API see or change another customer's data?
 
@@ -10,15 +10,15 @@ npx tenant-leak-tester --config tlt.config.json
 
 Use it only on systems you own or have written permission to test.
 
-**[Read the full guide](https://jawadulhadi.github.io/tenant-leak-tester/guide.html)** for every option, CI setup and troubleshooting.
+**[Read the full guide](https://jawadulhadi.github.io/leakcheck/guide.html)** for every option, CI setup and troubleshooting.
 
 ## Try it on the demo
 
 Needs Node.js 22 or later.
 
 ```sh
-git clone https://github.com/JawadulHadi/tenant-leak-tester
-cd tenant-leak-tester
+git clone https://github.com/JawadulHadi/leakcheck
+cd leakcheck
 npm install
 npm run demo
 ```
@@ -28,7 +28,7 @@ The demo starts a small NestJS API with deliberate bugs and reports them.
 ## Use it on your API
 
 1. Create two tenants in a **test** environment, each with some data of its own.
-2. Write `tlt.config.json`, starting from [`tlt.config.example.json`](https://github.com/JawadulHadi/tenant-leak-tester/blob/main/tlt.config.example.json).
+2. Write `tlt.config.json`, starting from [`tlt.config.example.json`](https://github.com/JawadulHadi/leakcheck/blob/main/tlt.config.example.json).
 3. Set the secrets as environment variables and run:
 
 ```sh
@@ -124,7 +124,7 @@ A `POST` route is tested when it has a path parameter or an entry in `bodies`.
 Start your API with seeded test data in an earlier step, then:
 
 ```yaml
-- uses: JawadulHadi/tenant-leak-tester@v1
+- uses: JawadulHadi/leakcheck@v1
   with:
     config: tlt.config.json
     sarif: tenant-leaks.sarif
@@ -156,7 +156,7 @@ A clean run is not proof that your API is safe.
 
 ## Release notes
 
-See [what changed in each version](https://github.com/JawadulHadi/tenant-leak-tester/blob/main/CHANGELOG.md).
+See [what changed in each version](https://github.com/JawadulHadi/leakcheck/blob/main/CHANGELOG.md).
 
 ## License
 

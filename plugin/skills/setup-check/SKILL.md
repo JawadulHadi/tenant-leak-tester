@@ -48,6 +48,6 @@ Load the real key from an environment variable. Never write it out or ask for it
 Put only routes you found in the code or the document.
 
 ## 3. Hand over
-Tell the user to create two test tenants that each own some records, set the environment variables, and run the check themselves as described in [the project guide](https://jawadulhadi.github.io/tenant-leak-tester/guide.html).
+Tell the user to create two test tenants that each own some records, set the environment variables, and run the check themselves as described in [the project guide](https://jawadulhadi.github.io/leakcheck/guide.html).
 
 The first run only reads. The tool's write option also sends `POST`, `PATCH`, `PUT` and `DELETE`: where the API leaks, tenant A's records really are changed or deleted, and `POST` routes may send email. Mention it only as a second step on disposable data.

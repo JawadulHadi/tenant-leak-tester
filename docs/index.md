@@ -7,8 +7,8 @@ npx tenant-leak-tester --config tlt.config.json
 ```
 
 [Read the guide](guide.md) ·
-[Release notes](https://github.com/JawadulHadi/tenant-leak-tester/blob/main/CHANGELOG.md) ·
-[Source on GitHub](https://github.com/JawadulHadi/tenant-leak-tester) ·
+[Release notes](https://github.com/JawadulHadi/leakcheck/blob/main/CHANGELOG.md) ·
+[Source on GitHub](https://github.com/JawadulHadi/leakcheck) ·
 [Package on npm](https://www.npmjs.com/package/tenant-leak-tester)
 
 ## What a run looks like

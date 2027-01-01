@@ -76,8 +76,8 @@ npm install --save-dev tenant-leak-tester
 The repository includes a small NestJS API with deliberate bugs.
 
 ```sh
-git clone https://github.com/JawadulHadi/tenant-leak-tester
-cd tenant-leak-tester
+git clone https://github.com/JawadulHadi/leakcheck
+cd leakcheck
 npm install
 npm run demo
 ```
@@ -286,7 +286,7 @@ jobs:
       - uses: actions/checkout@v7
       - name: Start the API with test data
         run: ./scripts/start-test-api.sh   # your own script
-      - uses: JawadulHadi/tenant-leak-tester@v1
+      - uses: JawadulHadi/leakcheck@v1
         with:
           config: tlt.config.json
           writes: 'true'                   # leave out to test reads only
@@ -398,5 +398,5 @@ npm test
 
 The tag starts `.github/workflows/publish.yml`, which tests, publishes to npm and creates the GitHub release with those notes.
 
-Report problems at https://github.com/JawadulHadi/tenant-leak-tester/issues.
+Report problems at https://github.com/JawadulHadi/leakcheck/issues.
 <!-- {% endraw %} -->

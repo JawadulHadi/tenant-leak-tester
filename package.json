@@ -15,10 +15,10 @@
   "author": "JawadulHadi",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/JawadulHadi/tenant-leak-tester.git"
+    "url": "git+https://github.com/JawadulHadi/leakcheck.git"
   },
-  "homepage": "https://jawadulhadi.github.io/tenant-leak-tester/",
-  "bugs": "https://github.com/JawadulHadi/tenant-leak-tester/issues",
+  "homepage": "https://jawadulhadi.github.io/leakcheck/",
+  "bugs": "https://github.com/JawadulHadi/leakcheck/issues",
   "bin": {
     "tenant-leak-tester": "dist/src/cli.js"
   },

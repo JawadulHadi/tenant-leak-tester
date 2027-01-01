@@ -1,6 +1,6 @@
 # tenant-leak-tester plugin
 
-Can one customer of your API see or change another customer's data? This plugin helps Claude set up [tenant-leak-tester](https://github.com/JawadulHadi/tenant-leak-tester) for your API, explain what it finds and fix the causes.
+Can one customer of your API see or change another customer's data? This plugin helps Claude set up [tenant-leak-tester](https://github.com/JawadulHadi/leakcheck) for your API, explain what it finds and fix the causes.
 
 The plugin holds instructions only. It runs no code and sends no requests. You run the test yourself.
 
@@ -25,4 +25,4 @@ The skills have Claude read your project's source and the report you share. The 
 
 ## Support
 
-Open an issue at <https://github.com/JawadulHadi/tenant-leak-tester/issues>. MIT licensed.
+Open an issue at <https://github.com/JawadulHadi/leakcheck/issues>. MIT licensed.

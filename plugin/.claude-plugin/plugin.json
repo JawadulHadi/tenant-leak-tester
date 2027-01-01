@@ -9,10 +9,10 @@
   },
   "license": "MIT",
   "icon": "./.claude-plugin/icon.png",
-  "repository": "https://github.com/JawadulHadi/tenant-leak-tester",
-  "homepage": "https://jawadulhadi.github.io/tenant-leak-tester/",
-  "documentationUrl": "https://github.com/JawadulHadi/tenant-leak-tester/blob/main/plugin/README.md",
-  "privacyPolicyUrl": "https://github.com/JawadulHadi/tenant-leak-tester/blob/main/plugin/PRIVACY.md",
-  "supportUrl": "https://github.com/JawadulHadi/tenant-leak-tester/issues",
+  "repository": "https://github.com/JawadulHadi/leakcheck",
+  "homepage": "https://jawadulhadi.github.io/leakcheck/",
+  "documentationUrl": "https://github.com/JawadulHadi/leakcheck/blob/main/plugin/README.md",
+  "privacyPolicyUrl": "https://github.com/JawadulHadi/leakcheck/blob/main/plugin/PRIVACY.md",
+  "supportUrl": "https://github.com/JawadulHadi/leakcheck/issues",
   "keywords": ["api-security", "multi-tenant", "tenant-isolation", "bola", "idor", "openapi"]
 }

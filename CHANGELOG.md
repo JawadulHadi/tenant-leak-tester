@@ -16,8 +16,8 @@ A documentation release. The tool works exactly as in 0.1.0.
 
 ### Added
 
-- A [full guide](https://jawadulhadi.github.io/tenant-leak-tester/guide.html): every option, CI setup and troubleshooting.
-- A [project website](https://jawadulhadi.github.io/tenant-leak-tester/).
+- A [full guide](https://jawadulhadi.github.io/leakcheck/guide.html): every option, CI setup and troubleshooting.
+- A [project website](https://jawadulhadi.github.io/leakcheck/).
 - These release notes, now included in the npm package.
 
 ### Changed
@@ -43,8 +43,8 @@ First release.
 
 - Needs Node.js 22 or later.
 - `--writes` really changes, deletes and adds data. Use a test environment with disposable data.
-- A clean run is not proof that your API is safe. See the [limits](https://jawadulhadi.github.io/tenant-leak-tester/guide.html#limits).
+- A clean run is not proof that your API is safe. See the [limits](https://jawadulhadi.github.io/leakcheck/guide.html#limits).
 
-[0.1.2]: https://github.com/JawadulHadi/tenant-leak-tester/compare/v0.1.1...v0.1.2
-[0.1.1]: https://github.com/JawadulHadi/tenant-leak-tester/compare/v0.1.0...v0.1.1
-[0.1.0]: https://github.com/JawadulHadi/tenant-leak-tester/releases/tag/v0.1.0
+[0.1.2]: https://github.com/JawadulHadi/leakcheck/compare/v0.1.1...v0.1.2
+[0.1.1]: https://github.com/JawadulHadi/leakcheck/compare/v0.1.0...v0.1.1
+[0.1.0]: https://github.com/JawadulHadi/leakcheck/releases/tag/v0.1.0
