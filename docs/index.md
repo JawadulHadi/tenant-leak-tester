@@ -1,15 +1,15 @@
 # Can one customer of your API reach another customer's data?
 
-`tenant-leak-tester` answers that one question. It reads your OpenAPI document, logs in as two test tenants and uses tenant A's record ids as tenant B.
+`leakcheck` answers that one question. It reads your OpenAPI document, logs in as two test tenants and uses tenant A's record ids as tenant B.
 
 ```sh
-npx tenant-leak-tester --config tlt.config.json
+npx @jawadulhadi/leakcheck --config leakcheck.config.json
 ```
 
 [Read the guide](guide.md) ·
 [Release notes](https://github.com/JawadulHadi/leakcheck/blob/main/CHANGELOG.md) ·
 [Source on GitHub](https://github.com/JawadulHadi/leakcheck) ·
-[Package on npm](https://www.npmjs.com/package/tenant-leak-tester)
+[Package on npm](https://www.npmjs.com/package/leakcheck)
 
 ## What a run looks like
 

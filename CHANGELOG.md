@@ -2,6 +2,14 @@
 
 The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and versions follow [Semantic Versioning](https://semver.org/).
 
+## [0.2.0] - 2027-01-02
+
+### Changed
+
+- Renamed to LeakCheck. The npm package is `@jawadulhadi/leakcheck`, the command is `leakcheck`, and the GitHub Action is `JawadulHadi/leakcheck`.
+- The default config file is `leakcheck.config.json`. An existing `tlt.config.json` is still used when `--config` is not given.
+- GitHub does not redirect renamed Actions: update `uses:` lines that point at the old repository.
+
 ## [0.1.2] - 2026-12-29
 
 The tool works exactly as in 0.1.1.

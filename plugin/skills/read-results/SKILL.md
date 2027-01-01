@@ -1,6 +1,6 @@
 ---
 name: read-results
-description: This skill should be used when the user shares tenant-leak-tester output or a SARIF file, or asks to "explain these leak results", "fix this tenant leak", "why is this route UNSURE" or "why was this route skipped".
+description: This skill should be used when the user shares leakcheck output or a SARIF file, or asks to "explain these leak results", "fix this tenant leak", "why is this route UNSURE" or "why was this route skipped".
 argument-hint: "[SARIF file or route]"
 ---
 

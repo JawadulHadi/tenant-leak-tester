@@ -26,7 +26,7 @@ jobs:
       - name: Run the action against it
         uses: ./
         with:
-          config: demo/tlt.ci.json
+          config: demo/leakcheck.ci.json
           writes: 'true'
           sarif: tenant-leaks.sarif
       - run: test -s tenant-leaks.sarif

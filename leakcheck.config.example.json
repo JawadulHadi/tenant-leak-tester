@@ -7,5 +7,5 @@
   },
   "ignore": ["GET /health"],
   "query": { "GET /reports/search": "q=invoice" },
-  "bodies": { "PATCH /invoices/{id}": { "title": "changed by the leak tester" } }
+  "bodies": { "PATCH /invoices/{id}": { "title": "changed by the LeakCheck" } }
 }

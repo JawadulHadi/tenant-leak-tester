@@ -1,9 +1,9 @@
-name: Tenant leak tester
+name: LeakCheck
 description: Fails the job when one tenant of your API can reach another tenant's data
 inputs:
   config:
     description: Path to the config file in your repository
-    default: tlt.config.json
+    default: ''
   writes:
     description: Also send POST, PATCH, PUT and DELETE (disposable test data only)
     default: 'false'
@@ -20,12 +20,13 @@ runs:
       shell: bash
       working-directory: ${{ github.action_path }}
     - run: |
-        args=(--config "$TLT_CONFIG")
-        if [ "$TLT_WRITES" = "true" ]; then args+=(--writes); fi
-        if [ -n "$TLT_SARIF" ]; then args+=(--sarif "$TLT_SARIF"); fi
+        args=()
+        if [ -n "$LEAKCHECK_CONFIG" ]; then args+=(--config "$LEAKCHECK_CONFIG"); fi
+        if [ "$LEAKCHECK_WRITES" = "true" ]; then args+=(--writes); fi
+        if [ -n "$LEAKCHECK_SARIF" ]; then args+=(--sarif "$LEAKCHECK_SARIF"); fi
         node "$GITHUB_ACTION_PATH/dist/src/cli.js" "${args[@]}"
       shell: bash
       env:
-        TLT_CONFIG: ${{ inputs.config }}
-        TLT_WRITES: ${{ inputs.writes }}
-        TLT_SARIF: ${{ inputs.sarif }}
+        LEAKCHECK_CONFIG: ${{ inputs.config }}
+        LEAKCHECK_WRITES: ${{ inputs.writes }}
+        LEAKCHECK_SARIF: ${{ inputs.sarif }}

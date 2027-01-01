@@ -1,7 +1,7 @@
 {
-  "name": "tenant-leak-tester",
-  "displayName": "tenant-leak-tester",
-  "version": "0.1.2",
+  "name": "leakcheck",
+  "displayName": "leakcheck",
+  "version": "0.2.0",
   "description": "Set up a tenant isolation check for your own API, then understand and fix what it finds. Claude writes the config; you run the test.",
   "author": {
     "name": "Jawad Ul Hadi",

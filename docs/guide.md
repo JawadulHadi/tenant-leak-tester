@@ -1,5 +1,5 @@
 <!-- {% raw %} -->
-# tenant-leak-tester guide
+# LeakCheck guide
 
 - [What it checks](#what-it-checks)
 - [How it works](#how-it-works)
@@ -55,18 +55,18 @@ When the tool cannot tell whether access was blocked, it reports `UNSURE`, not `
 You need Node.js 22 or later. The tool has no runtime dependencies.
 
 ```sh
-npx tenant-leak-tester --config tlt.config.json
+npx @jawadulhadi/leakcheck --config leakcheck.config.json
 ```
 
 To keep it in a project:
 
 ```sh
-npm install --save-dev tenant-leak-tester
+npm install --save-dev leakcheck
 ```
 
 | Option | Purpose |
 |---|---|
-| `--config <file>` | Config file. Default: `tlt.config.json` |
+| `--config <file>` | Config file. Default: `leakcheck.config.json` |
 | `--writes` | Also send `POST`, `PATCH`, `PUT` and `DELETE` |
 | `--sarif <file>` | Also write the findings to a SARIF file |
 | `--help` | Show the options |
@@ -100,7 +100,7 @@ Part of the output:
 1. Use a **test** environment with disposable data.
 2. Create two tenants. Give each one some records of every kind you want tested.
 3. Find your OpenAPI JSON. For NestJS with `SwaggerModule.setup('api', ...)` it is at `/api-json`. FastAPI serves it at `/openapi.json`.
-4. Write `tlt.config.json`.
+4. Write `leakcheck.config.json`.
 5. Run without `--writes` first. Read the `SKIP` lines: they are routes that were not tested.
 
 The request URL is `baseUrl` followed by the path exactly as the document writes it. The `servers` section of the document is not used.
@@ -288,7 +288,7 @@ jobs:
         run: ./scripts/start-test-api.sh   # your own script
       - uses: JawadulHadi/leakcheck@v1
         with:
-          config: tlt.config.json
+          config: leakcheck.config.json
           writes: 'true'                   # leave out to test reads only
           sarif: tenant-leaks.sarif
         env:
@@ -298,14 +298,14 @@ jobs:
 
 | Input | Default | Purpose |
 |---|---|---|
-| `config` | `tlt.config.json` | Config file in your repository |
+| `config` | `leakcheck.config.json` | Config file in your repository |
 | `writes` | `false` | Also send the write requests |
 | `sarif` | | Write the findings to this file |
 
 ### Other CI systems
 
 ```sh
-npx tenant-leak-tester --config tlt.config.json --sarif tenant-leaks.sarif
+npx @jawadulhadi/leakcheck --config leakcheck.config.json --sarif tenant-leaks.sarif
 ```
 
 The exit code fails the job on a leak or an unproven route.
@@ -320,7 +320,7 @@ To show the findings in GitHub code scanning:
 permissions:
   security-events: write
 steps:
-  # ... the tenant-leak-tester step ...
+  # ... the leakcheck step ...
   - uses: github/codeql-action/upload-sarif@v3
     if: always()
     with:

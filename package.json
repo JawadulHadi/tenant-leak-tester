@@ -1,6 +1,7 @@
 {
-  "name": "tenant-leak-tester",
-  "version": "0.1.2",
+  "name": "@jawadulhadi/leakcheck",
+  "version": "0.2.0",
+  "publishConfig": { "access": "public" },
   "description": "Checks whether one tenant of your API can read or change another tenant's data",
   "keywords": [
     "api-security",
@@ -20,12 +21,12 @@
   "homepage": "https://jawadulhadi.github.io/leakcheck/",
   "bugs": "https://github.com/JawadulHadi/leakcheck/issues",
   "bin": {
-    "tenant-leak-tester": "dist/src/cli.js"
+    "leakcheck": "dist/src/cli.js"
   },
   "files": [
     "dist/src",
     "CHANGELOG.md",
-    "tlt.config.example.json"
+    "leakcheck.config.example.json"
   ],
   "engines": {
     "node": ">=22"

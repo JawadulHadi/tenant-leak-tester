@@ -1,11 +1,11 @@
-# leakcheck (tenant-leak-tester)
+# LeakCheck
 
 Checks one thing: can one customer of your API see or change another customer's data?
 
 It reads your OpenAPI document, logs in as two test tenants, takes record ids that belong to tenant A and uses them as tenant B. It can also check what lower-privilege users inside tenant A can reach.
 
 ```sh
-npx tenant-leak-tester --config tlt.config.json
+npx @jawadulhadi/leakcheck --config leakcheck.config.json
 ```
 
 Use it only on systems you own or have written permission to test.
@@ -28,18 +28,18 @@ The demo starts a small NestJS API with deliberate bugs and reports them.
 ## Use it on your API
 
 1. Create two tenants in a **test** environment, each with some data of its own.
-2. Write `tlt.config.json`, starting from [`tlt.config.example.json`](https://github.com/JawadulHadi/leakcheck/blob/main/tlt.config.example.json).
+2. Write `leakcheck.config.json`, starting from [`leakcheck.config.example.json`](https://github.com/JawadulHadi/leakcheck/blob/main/leakcheck.config.example.json).
 3. Set the secrets as environment variables and run:
 
 ```sh
-npx tenant-leak-tester --config tlt.config.json
+npx @jawadulhadi/leakcheck --config leakcheck.config.json
 ```
 
 For NestJS with `SwaggerModule.setup('api', ...)`, the document is at `/api-json`.
 
 | Option | Purpose |
 |---|---|
-| `--config` | Config file. Default `tlt.config.json` |
+| `--config` | Config file. Default `leakcheck.config.json` |
 | `--writes` | Also send `POST`, `PATCH`, `PUT` and `DELETE` |
 | `--sarif` | Also write the findings to a SARIF file |
 
@@ -126,7 +126,7 @@ Start your API with seeded test data in an earlier step, then:
 ```yaml
 - uses: JawadulHadi/leakcheck@v1
   with:
-    config: tlt.config.json
+    config: leakcheck.config.json
     sarif: tenant-leaks.sarif
   env:
     TENANT_A_TOKEN: ${{ secrets.TENANT_A_TOKEN }}

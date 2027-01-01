@@ -222,7 +222,7 @@ test('writes leaks and unsure results to SARIF', () => {
       { status: 'UNSURE', method: 'GET', path: '/c', detail: 'x' },
       { status: 'OK', method: 'GET', path: '/d', detail: 'x' },
     ],
-    'tlt.config.json',
+    'leakcheck.config.json',
   );
   assert.deepEqual(
     log.runs[0].results.map((r) => `${r.level} ${r.ruleId}`),

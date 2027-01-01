@@ -16,7 +16,7 @@ export function sarif(results: Result[], configFile: string) {
       {
         tool: {
           driver: {
-            name: 'tenant-leak-tester',
+            name: 'leakcheck',
             informationUri: 'https://github.com/JawadulHadi/leakcheck',
             rules: Object.entries(RULES).map(([id, text]) => ({ id, shortDescription: { text } })),
           },

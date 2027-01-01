@@ -1,10 +1,10 @@
 {
-  "name": "tenant-leak-tester",
+  "name": "leakcheck",
   "owner": { "name": "Jawad Ul Hadi", "url": "https://github.com/JawadulHadi" },
   "description": "Tenant isolation checks for APIs you own.",
   "plugins": [
     {
-      "name": "tenant-leak-tester",
+      "name": "leakcheck",
       "source": "./plugin",
       "description": "Set up a tenant isolation check, then understand and fix what it finds."
     }
